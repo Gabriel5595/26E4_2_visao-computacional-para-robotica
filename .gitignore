@@ -1,0 +1,9 @@
+.venv/
+UTKFace/
+UTKFace.tar.gz
+*.caffemodel
+deploy_gender.prototxt
+deploy_age.prototxt
+Positivas/
+Negativas/
+__pycache__/
